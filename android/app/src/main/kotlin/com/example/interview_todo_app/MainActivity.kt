@@ -1,4 +1,4 @@
-package com.example.demotest
+package com.example.interview_todo_app
 
 import io.flutter.embedding.android.FlutterActivity
 
