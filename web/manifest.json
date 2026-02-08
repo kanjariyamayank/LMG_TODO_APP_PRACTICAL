@@ -1,6 +1,6 @@
 {
-    "name": "demotest",
-    "short_name": "demotest",
+    "name": "sorting_value",
+    "short_name": "sorting_value",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
